@@ -12,8 +12,7 @@ INTERFACES
                  latency_s: float, model_id: str, fingerprint: str}
 2. run_probes(path: str, track: str) -> list[ProbeResult]
 3. score(results: list[ProbeResult]) -> Scorecard
-4. Scorecard is written as JSON to runs/<date>_<track>.json and rendered
-   as a table to stdout.
+4. Scorecard is written as JSON to the directory configured in config.json (as runs_dir) using the format <date>_<track>.json and rendered as a table to stdout.
 
 CONTRACTS
 - The probe set is JSONL; each line has: id, class, messages, checker,
