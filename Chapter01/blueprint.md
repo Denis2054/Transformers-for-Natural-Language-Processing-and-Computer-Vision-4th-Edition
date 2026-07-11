@@ -21,15 +21,15 @@ CONTRACTS
 - Both tracks are called through the single complete() interface. No
   track-specific logic outside the two binding functions.
 - Every call records tokens_in, tokens_out, latency_s, and cost_usd.
-  Frontier cost uses per-token prices read from registry.md. Local cost
-  uses gpu_hourly_usd from registry.md divided by measured throughput.
+  Frontier cost uses per-token prices read from registry.json. Local cost
+  uses gpu_hourly_usd from registry.json divided by measured throughput.
 
 CONSTRAINTS
 - Runs end to end on a free Colab T4 GPU: the open-weight model must fit
   in 16 GB VRAM quantized; total run under 20 minutes for 30 probes.
 - All package installs are version-pinned. All secrets arrive via
   environment variables. No secret literals in code or notebook output.
-- Model identifiers are read from registry.md, never hardcoded.
+- Model identifiers are read from registry.json, never hardcoded.
 - Failures are recorded as failed probes, never as crashes: any exception
   in one probe must not abort the run.
 
