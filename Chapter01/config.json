@@ -1,7 +1,7 @@
 {
   "registry_path": "registry.json",
   "probes_path": "probes_v1.jsonl",
-  "runs_dir": "runs",
+  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
   "run_frontier": true,
   "run_open_weight": true,
   "max_output_tokens": 512,
