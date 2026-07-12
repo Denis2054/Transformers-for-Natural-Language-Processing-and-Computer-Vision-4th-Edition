@@ -1,9 +1,0 @@
-{
-  "registry_path": "registry.json",
-  "probes_path": "arch_probes_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/arch_harness_runs",
-  "ctx_sweep": [1024, 4096, 16384, 32768, 65536],
-  "batch": 8,
-  "kv_dtype_bytes": 2,
-  "seed": 2
-}
