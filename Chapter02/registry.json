@@ -1,0 +1,9 @@
+{
+  "last_verified": "2026-07-08",
+  "primary_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "primary_revision": "main",
+  "quantization": "4bit",
+  "contrast_model_id": "gpt2",
+  "moe_model_id": null,
+  "gpu_total_gb": 15.0
+}
