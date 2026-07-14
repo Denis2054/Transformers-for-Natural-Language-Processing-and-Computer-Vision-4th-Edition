@@ -1,0 +1,12 @@
+{
+  "registry_path": "registry.json",
+  "suite_path": "context_probes_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/context_engineering_runs",
+  "budget_tokens": 2048,
+  "order_policy": "edges",
+  "pad_levels": [0, 256, 512, 1024, 2048],
+  "max_unverified_hops": 3,
+  "decay_per_step_p": 0.9,
+  "run_model_backed": false,
+  "seed": 4
+}
