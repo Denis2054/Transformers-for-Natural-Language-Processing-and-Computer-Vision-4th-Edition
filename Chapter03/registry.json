@@ -1,0 +1,17 @@
+{
+  "last_verified": "2026-07-15",
+  "reasoning_model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "standard_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "main",
+  "quantization": "4bit",
+  "reasoning_think_close_tag": "</think>",
+  "effort_to_max_reasoning_tokens": {"64": 64, "128": 128, "256": 256, "512": 512, "1024": 1024},
+  "frontier_canary": {
+    "provider": "openai",
+    "model_id": "gpt-5.2-2025-12-11",
+    "api_surface": "responses",
+    "reasoning_effort": "high",
+    "api_key_env_var": "FRONTIER_API_KEY",
+    "pricing_usd_per_1k_tokens": {"input": 0.00175, "output": 0.014}
+  }
+}
