@@ -6,5 +6,5 @@
   "plateau_budget": 256,
   "cost_bar_acc_per_1k": 6.0,
   "seed": 3,
-  "use_reference_backend": true
+  "use_reference_backend": false
 }
