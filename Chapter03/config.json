@@ -7,5 +7,5 @@
   "cost_bar_acc_per_1k": 6.0,
   "seed": 3,
   "use_reference_backend": false,
-  "run_frontier_canary": true
+  "run_frontier_canary": false
 }
