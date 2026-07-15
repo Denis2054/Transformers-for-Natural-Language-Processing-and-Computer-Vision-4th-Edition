@@ -1,8 +1,0 @@
-{
-  "last_verified": "2026-07-12",
-  "reasoning_model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-  "standard_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
-  "model_revision": "main",
-  "quantization": "4bit",
-  "effort_to_max_reasoning_tokens": {"64": 64, "128": 128, "256": 256, "512": 512, "1024": 1024}
-}
