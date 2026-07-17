@@ -1,0 +1,60 @@
+{"id": "c001", "class": "arith", "checker": "first_int", "expected": "108", "messages": [{"role": "user", "content": "What is 37 + 71? Answer with the number only."}]}
+{"id": "c002", "class": "arith", "checker": "first_int", "expected": "138", "messages": [{"role": "user", "content": "What is 56 + 82? Answer with the number only."}]}
+{"id": "c003", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 's' appear in 'strawberry'? Number only."}]}
+{"id": "c004", "class": "arith", "checker": "first_int", "expected": "56", "messages": [{"role": "user", "content": "What is 41 + 15? Answer with the number only."}]}
+{"id": "c005", "class": "arith", "checker": "first_int", "expected": "86", "messages": [{"role": "user", "content": "What is 22 + 64? Answer with the number only."}]}
+{"id": "c006", "class": "compare", "checker": "first_int", "expected": "90", "messages": [{"role": "user", "content": "Which is larger, 66 or 90? Answer with the number only."}]}
+{"id": "c007", "class": "compare", "checker": "first_int", "expected": "77", "messages": [{"role": "user", "content": "Which is larger, 77 or 31? Answer with the number only."}]}
+{"id": "c008", "class": "compare", "checker": "first_int", "expected": "56", "messages": [{"role": "user", "content": "Which is larger, 37 or 56? Answer with the number only."}]}
+{"id": "c009", "class": "compare", "checker": "first_int", "expected": "96", "messages": [{"role": "user", "content": "Which is larger, 96 or 19? Answer with the number only."}]}
+{"id": "c010", "class": "arith", "checker": "first_int", "expected": "163", "messages": [{"role": "user", "content": "What is 76 + 87? Answer with the number only."}]}
+{"id": "c011", "class": "compare", "checker": "first_int", "expected": "86", "messages": [{"role": "user", "content": "Which is larger, 86 or 2? Answer with the number only."}]}
+{"id": "c012", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'w' appear in 'strawberry'? Number only."}]}
+{"id": "c013", "class": "count", "checker": "first_int", "expected": "4", "messages": [{"role": "user", "content": "How many times does the letter 'i' appear in 'mississippi'? Number only."}]}
+{"id": "c014", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'n' appear in 'assessment'? Number only."}]}
+{"id": "c015", "class": "compare", "checker": "first_int", "expected": "51", "messages": [{"role": "user", "content": "Which is larger, 9 or 51? Answer with the number only."}]}
+{"id": "c016", "class": "count", "checker": "first_int", "expected": "4", "messages": [{"role": "user", "content": "How many times does the letter 's' appear in 'assessment'? Number only."}]}
+{"id": "c017", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'a' appear in 'strawberry'? Number only."}]}
+{"id": "c018", "class": "compare", "checker": "first_int", "expected": "62", "messages": [{"role": "user", "content": "Which is larger, 20 or 62? Answer with the number only."}]}
+{"id": "c019", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'm' appear in 'assessment'? Number only."}]}
+{"id": "c020", "class": "count", "checker": "first_int", "expected": "3", "messages": [{"role": "user", "content": "How many times does the letter 'a' appear in 'banana'? Number only."}]}
+{"id": "c021", "class": "count", "checker": "first_int", "expected": "4", "messages": [{"role": "user", "content": "How many times does the letter 'i' appear in 'mississippi'? Number only."}]}
+{"id": "c022", "class": "compare", "checker": "first_int", "expected": "96", "messages": [{"role": "user", "content": "Which is larger, 24 or 96? Answer with the number only."}]}
+{"id": "c023", "class": "compare", "checker": "first_int", "expected": "32", "messages": [{"role": "user", "content": "Which is larger, 32 or 3? Answer with the number only."}]}
+{"id": "c024", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'm' appear in 'mississippi'? Number only."}]}
+{"id": "c025", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 's' appear in 'strawberry'? Number only."}]}
+{"id": "c026", "class": "compare", "checker": "first_int", "expected": "47", "messages": [{"role": "user", "content": "Which is larger, 47 or 15? Answer with the number only."}]}
+{"id": "c027", "class": "arith", "checker": "first_int", "expected": "54", "messages": [{"role": "user", "content": "What is 41 + 13? Answer with the number only."}]}
+{"id": "c028", "class": "count", "checker": "first_int", "expected": "2", "messages": [{"role": "user", "content": "How many times does the letter 'e' appear in 'assessment'? Number only."}]}
+{"id": "c029", "class": "arith", "checker": "first_int", "expected": "105", "messages": [{"role": "user", "content": "What is 89 + 16? Answer with the number only."}]}
+{"id": "c030", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'e' appear in 'strawberry'? Number only."}]}
+{"id": "c031", "class": "compare", "checker": "first_int", "expected": "56", "messages": [{"role": "user", "content": "Which is larger, 31 or 56? Answer with the number only."}]}
+{"id": "c032", "class": "count", "checker": "first_int", "expected": "4", "messages": [{"role": "user", "content": "How many times does the letter 'i' appear in 'mississippi'? Number only."}]}
+{"id": "c033", "class": "arith", "checker": "first_int", "expected": "64", "messages": [{"role": "user", "content": "What is 25 + 39? Answer with the number only."}]}
+{"id": "c034", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'm' appear in 'mississippi'? Number only."}]}
+{"id": "c035", "class": "arith", "checker": "first_int", "expected": "158", "messages": [{"role": "user", "content": "What is 83 + 75? Answer with the number only."}]}
+{"id": "c036", "class": "arith", "checker": "first_int", "expected": "83", "messages": [{"role": "user", "content": "What is 18 + 65? Answer with the number only."}]}
+{"id": "c037", "class": "count", "checker": "first_int", "expected": "3", "messages": [{"role": "user", "content": "How many times does the letter 'r' appear in 'strawberry'? Number only."}]}
+{"id": "c038", "class": "compare", "checker": "first_int", "expected": "54", "messages": [{"role": "user", "content": "Which is larger, 54 or 8? Answer with the number only."}]}
+{"id": "c039", "class": "arith", "checker": "first_int", "expected": "60", "messages": [{"role": "user", "content": "What is 19 + 41? Answer with the number only."}]}
+{"id": "c040", "class": "arith", "checker": "first_int", "expected": "94", "messages": [{"role": "user", "content": "What is 20 + 74? Answer with the number only."}]}
+{"id": "c041", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 's' appear in 'strawberry'? Number only."}]}
+{"id": "c042", "class": "arith", "checker": "first_int", "expected": "138", "messages": [{"role": "user", "content": "What is 64 + 74? Answer with the number only."}]}
+{"id": "c043", "class": "arith", "checker": "first_int", "expected": "77", "messages": [{"role": "user", "content": "What is 56 + 21? Answer with the number only."}]}
+{"id": "c044", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'a' appear in 'assessment'? Number only."}]}
+{"id": "c045", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'b' appear in 'banana'? Number only."}]}
+{"id": "c046", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'b' appear in 'banana'? Number only."}]}
+{"id": "c047", "class": "count", "checker": "first_int", "expected": "2", "messages": [{"role": "user", "content": "How many times does the letter 'n' appear in 'banana'? Number only."}]}
+{"id": "c048", "class": "compare", "checker": "first_int", "expected": "27", "messages": [{"role": "user", "content": "Which is larger, 17 or 27? Answer with the number only."}]}
+{"id": "c049", "class": "compare", "checker": "first_int", "expected": "39", "messages": [{"role": "user", "content": "Which is larger, 39 or 27? Answer with the number only."}]}
+{"id": "c050", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'm' appear in 'assessment'? Number only."}]}
+{"id": "c051", "class": "compare", "checker": "first_int", "expected": "65", "messages": [{"role": "user", "content": "Which is larger, 42 or 65? Answer with the number only."}]}
+{"id": "c052", "class": "compare", "checker": "first_int", "expected": "89", "messages": [{"role": "user", "content": "Which is larger, 78 or 89? Answer with the number only."}]}
+{"id": "c053", "class": "arith", "checker": "first_int", "expected": "56", "messages": [{"role": "user", "content": "What is 26 + 30? Answer with the number only."}]}
+{"id": "c054", "class": "compare", "checker": "first_int", "expected": "92", "messages": [{"role": "user", "content": "Which is larger, 90 or 92? Answer with the number only."}]}
+{"id": "c055", "class": "arith", "checker": "first_int", "expected": "96", "messages": [{"role": "user", "content": "What is 38 + 58? Answer with the number only."}]}
+{"id": "c056", "class": "count", "checker": "first_int", "expected": "2", "messages": [{"role": "user", "content": "How many times does the letter 'n' appear in 'banana'? Number only."}]}
+{"id": "c057", "class": "arith", "checker": "first_int", "expected": "53", "messages": [{"role": "user", "content": "What is 37 + 16? Answer with the number only."}]}
+{"id": "c058", "class": "arith", "checker": "first_int", "expected": "71", "messages": [{"role": "user", "content": "What is 45 + 26? Answer with the number only."}]}
+{"id": "c059", "class": "count", "checker": "first_int", "expected": "1", "messages": [{"role": "user", "content": "How many times does the letter 'e' appear in 'strawberry'? Number only."}]}
+{"id": "c060", "class": "compare", "checker": "first_int", "expected": "86", "messages": [{"role": "user", "content": "Which is larger, 54 or 86? Answer with the number only."}]}
