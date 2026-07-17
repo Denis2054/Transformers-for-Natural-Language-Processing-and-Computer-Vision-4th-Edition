@@ -1,0 +1,15 @@
+{
+  "last_verified": "2026-07-17",
+  "framework_id": "shim",
+  "framework_version": "1.0",
+  "framework_pin": "shim-v1",
+  "framework_default_preamble": "SYSTEM: You are a helpful assistant. Be concise and cite sources.\n",
+  "retrieve_snapshot": "local-index-v1",
+  "answer_snapshot": "local-model-v1",
+  "gate_snapshot": "gate-v1",
+  "decay_gate_hop": 2,
+  "rung1_usd_per_1k_tokens": 0.0,
+  "rung2_gateway_model_id": "gpt-4o-mini-2024-07-18",
+  "rung2_usd_per_1k_in": 0.00015,
+  "rung2_usd_per_1k_out": 0.0006
+}

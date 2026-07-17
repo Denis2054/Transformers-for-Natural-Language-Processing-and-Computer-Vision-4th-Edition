@@ -1,0 +1,11 @@
+{
+  "registry_path": "registry.json",
+  "suite_path": "orchestrate_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
+  "pipeline": ["retrieve", "answer", "verify"],
+  "gate_step": "verify",
+  "top_k": 2,
+  "seed": 7,
+  "install_rung2_toolchain": false,
+  "rung2_pins": ["openai==2.45.0", "httpx==0.27.2"]
+}
