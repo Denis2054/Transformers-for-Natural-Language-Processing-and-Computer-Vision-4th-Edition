@@ -7,6 +7,6 @@
   "pad_levels": [0, 256, 512, 1024, 2048],
   "max_unverified_hops": 3,
   "decay_per_step_p": 0.9,
-  "run_model_backed": false,
+  "run_model_backed": true,
   "seed": 4
 }
