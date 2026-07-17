@@ -1,0 +1,13 @@
+{
+  "registry_path": "registry.json",
+  "corpus_path": "rag_contract_corpus_v1.jsonl",
+  "golden_path": "rag_contract_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
+  "run_in_memory": true,
+  "run_sqlite": true,
+  "abstain_when_unsupported": true,
+  "use_real_embedder": false,
+  "install_real_embedder_stack": false,
+  "stress_chunking": [[60, 12], [6, 0]],
+  "seed": 20260709
+}
