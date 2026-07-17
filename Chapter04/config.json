@@ -8,5 +8,6 @@
   "max_unverified_hops": 3,
   "decay_per_step_p": 0.9,
   "run_model_backed": true,
+  "enterprise_mode": true,
   "seed": 4
 }
