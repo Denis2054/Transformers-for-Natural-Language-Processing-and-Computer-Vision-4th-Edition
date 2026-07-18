@@ -1,0 +1,12 @@
+{
+  "registry_path": "registry.json",
+  "suite_path": "api_contract_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
+  "policy": ["primary", "fallback"],
+  "max_retries": 2,
+  "breaker_threshold": 3,
+  "latency_envelope_ms": 8000,
+  "token_band_pct": 0.25,
+  "use_local_model": false,
+  "seed": 5
+}

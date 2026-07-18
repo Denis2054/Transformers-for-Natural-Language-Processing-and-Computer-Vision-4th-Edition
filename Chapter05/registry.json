@@ -1,0 +1,10 @@
+{
+  "last_verified": "2026-07-14",
+  "providers": {
+    "primary":  {"snapshot": "local-a@2026-01-15", "price_in": 0.05, "price_out": 0.15},
+    "fallback": {"snapshot": "local-b@2026-01-15", "price_in": 0.20, "price_out": 0.60}
+  },
+  "policy": ["primary", "fallback"],
+  "local_model_id": "google/flan-t5-small",
+  "local_model_revision": "main"
+}
