@@ -73,7 +73,7 @@ DECISION BINDINGS
 - standard = the registry's size-matched instruct model, 4-bit, no
   reasoning stage.
 - The matched ceiling (AC3) is threaded identically into both calls.
-- A frontier reasoner is bound only as the rung-2b billing canary: one
+- A frontier reasoner is bound only as the rung-3 billing canary: one
   call, audit only. It is excluded from the sweep by design, because a
   frontier reasoner answers this suite without binding the ceiling, so it
   measures billing, not budget.
