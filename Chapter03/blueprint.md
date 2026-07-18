@@ -24,7 +24,7 @@ INTERFACES
 5. roi(trials, cost_bar) -> Scorecard              # per class, never averaged
 6. acceptance(trials, scorecard) -> Verdicts
 7. The scorecard is written as JSON to the directory configured in
-   config.json (as runs_dir) using the format <date>_reasoning_roi.json and
+   config.json (as runs_dir) using the format <date>_<timestamp>_<SCENARIO>_reasoning_roi.json and
    rendered to stdout.
 
 CONTRACTS
