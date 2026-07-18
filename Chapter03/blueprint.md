@@ -58,7 +58,7 @@ CONTRACTS
 CONSTRAINTS
 - Runs end to end on a free Colab session: the reference backend needs no
   GPU and no secret; the real backend loads both models 4-bit on a T4.
-- All package installs are version-pinned. Any frontier key used on rung 2b
+- All package installs are version-pinned. Any frontier key used on rung 3
   arrives via an environment variable whose NAME is read from registry.json;
   no secret literals anywhere.
 - Model identifiers, revision, and quantization are read from
