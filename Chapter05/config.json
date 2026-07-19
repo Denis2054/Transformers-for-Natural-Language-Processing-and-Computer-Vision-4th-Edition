@@ -1,7 +1,7 @@
 {
   "registry_path": "registry.json",
   "suite_path": "api_contract_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
+  "runs_dir": "/content/drive/MyDrive/ai_factory/ai_gateway_runs",
   "policy": ["primary", "fallback"],
   "max_retries": 2,
   "breaker_threshold": 3,
