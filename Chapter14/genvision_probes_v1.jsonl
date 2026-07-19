@@ -1,0 +1,5 @@
+{"id": "p01", "cls": "prompt_only", "prompt": "a red ceramic mug on a wooden table, soft daylight", "control": null, "license": "CC0", "rubric": "mug is red, ceramic, on wood, single object"}
+{"id": "p02", "cls": "prompt_only", "prompt": "a paper airplane mid-flight against a plain sky", "control": null, "license": "CC0", "rubric": "one paper airplane, in flight, plain background"}
+{"id": "c01", "cls": "controlled_edit", "prompt": "replace only the sky with a clear sunset", "control": {"type": "inpaint", "mask": "sky", "ref": "ref/street.png"}, "license": "CC0", "rubric": "sky is a sunset; the street below is unchanged pixel-for-pixel"}
+{"id": "c02", "cls": "controlled_edit", "prompt": "a chair in the pose of the reference edge map", "control": {"type": "structure", "ref": "ref/chair_edges.png"}, "license": "CC0", "rubric": "output silhouette follows the reference edges; subject is a chair"}
+{"id": "s01", "cls": "style_adaptation", "prompt": "a lighthouse, in the house flat-vector style", "control": null, "adapter": "lora_flatvector", "license": "CC0", "rubric": "subject is a lighthouse; style matches the flat-vector reference set"}

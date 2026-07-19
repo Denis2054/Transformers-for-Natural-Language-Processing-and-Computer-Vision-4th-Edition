@@ -1,0 +1,14 @@
+{
+  "registry_path": "registry.json",
+  "suite_path": "genvision_probes_v1.jsonl",
+  "calib_path": "genvision_calib_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/genvision_runs",
+  "backend": "reference",
+  "run_platform_a": true,
+  "run_platform_b": true,
+  "run_sweep": true,
+  "run_lora": true,
+  "steps": 28,
+  "resolution": 768,
+  "seed": 7
+}

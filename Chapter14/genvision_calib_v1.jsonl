@@ -1,0 +1,9 @@
+{"id": "k_p01", "cls": "prompt_only", "prompt": "a red ceramic mug on a wooden table, soft daylight", "control": null, "adapter": null, "guidance": 5.0, "human": 5}
+{"id": "k_p02", "cls": "prompt_only", "prompt": "a paper airplane mid-flight against a plain sky", "control": null, "adapter": null, "guidance": 5.0, "human": 5}
+{"id": "k_p03", "cls": "prompt_only", "prompt": "a paper airplane mid-flight against a plain sky", "control": null, "adapter": null, "guidance": 20.0, "human": 4}
+{"id": "k_c01", "cls": "controlled_edit", "prompt": "replace only the sky with a clear sunset", "control": {"type": "inpaint", "mask": "sky", "ref": "ref/street.png"}, "adapter": null, "guidance": 5.0, "human": 4}
+{"id": "k_c02", "cls": "controlled_edit", "prompt": "a chair in the pose of the reference edge map", "control": {"type": "structure", "ref": "ref/chair_edges.png"}, "adapter": null, "guidance": 5.0, "human": 4}
+{"id": "k_c03", "cls": "controlled_edit", "prompt": "replace only the sky with a clear sunset", "control": {"type": "inpaint", "mask": "sky", "ref": "ref/street.png"}, "adapter": null, "guidance": 7.5, "human": 5}
+{"id": "k_s01", "cls": "style_adaptation", "prompt": "a lighthouse, in the house flat-vector style", "control": null, "adapter": null, "guidance": 5.0, "human": 3}
+{"id": "k_s02", "cls": "style_adaptation", "prompt": "a lighthouse, in the house flat-vector style", "control": null, "adapter": "lora_flatvector", "guidance": 5.0, "human": 4}
+{"id": "k_s03", "cls": "style_adaptation", "prompt": "a beacon tower, in the house flat-vector style", "control": null, "adapter": "lora_flatvector", "guidance": 5.0, "human": 4}
