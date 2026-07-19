@@ -1,7 +1,7 @@
 {
   "registry_path": "registry.json",
   "suite_path": "roi_probes_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/roi_harness_runs",
+  "runs_dir": "/content/drive/MyDrive/ai_factory/roi_harness_runs",
   "budget_sweep": [64, 128, 256, 512, 1024],
   "plateau_budget": 512,
   "cost_bar_acc_per_1k": 6.0,
