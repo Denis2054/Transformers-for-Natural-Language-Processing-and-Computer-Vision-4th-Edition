@@ -1,7 +1,7 @@
 {
   "registry_path": "registry.json",
   "suite_path": "context_probes_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/context_engineering_runs",
+  "runs_dir": "/content/drive/MyDrive/ai_factory/context_engineering_runs",
   "budget_tokens": 2048,
   "order_policy": "edges",
   "pad_levels": [0, 256, 512, 1024, 2048],
