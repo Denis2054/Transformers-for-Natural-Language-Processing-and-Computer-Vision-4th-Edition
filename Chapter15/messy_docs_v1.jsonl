@@ -1,0 +1,120 @@
+{"id": "p00_print", "page_id": 0, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1000", "query": "invoice number", "checker": "exact"}
+{"id": "p00_table", "page_id": 0, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "7511.71", "query": "table total amount", "checker": "exact"}
+{"id": "p00_figure", "page_id": 0, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p00_degraded", "page_id": 0, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT998485", "query": "account number", "checker": "exact"}
+{"id": "p00_handwriting", "page_id": 0, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p01_print", "page_id": 1, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1001", "query": "invoice number", "checker": "exact"}
+{"id": "p01_table", "page_id": 1, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "7729.57", "query": "table total amount", "checker": "exact"}
+{"id": "p01_figure", "page_id": 1, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p01_degraded", "page_id": 1, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT632510", "query": "account number", "checker": "exact"}
+{"id": "p01_handwriting", "page_id": 1, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p02_print", "page_id": 2, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1002", "query": "invoice number", "checker": "exact"}
+{"id": "p02_table", "page_id": 2, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "3211.23", "query": "table total amount", "checker": "exact"}
+{"id": "p02_figure", "page_id": 2, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p02_degraded", "page_id": 2, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT942950", "query": "account number", "checker": "exact"}
+{"id": "p02_handwriting", "page_id": 2, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p03_print", "page_id": 3, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1003", "query": "invoice number", "checker": "exact"}
+{"id": "p03_table", "page_id": 3, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "3150.12", "query": "table total amount", "checker": "exact"}
+{"id": "p03_figure", "page_id": 3, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p03_degraded", "page_id": 3, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT568286", "query": "account number", "checker": "exact"}
+{"id": "p03_handwriting", "page_id": 3, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p04_print", "page_id": 4, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1004", "query": "invoice number", "checker": "exact"}
+{"id": "p04_table", "page_id": 4, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "1585.68", "query": "table total amount", "checker": "exact"}
+{"id": "p04_figure", "page_id": 4, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p04_degraded", "page_id": 4, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT948973", "query": "account number", "checker": "exact"}
+{"id": "p04_handwriting", "page_id": 4, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p05_print", "page_id": 5, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1005", "query": "invoice number", "checker": "exact"}
+{"id": "p05_table", "page_id": 5, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "786.76", "query": "table total amount", "checker": "exact"}
+{"id": "p05_figure", "page_id": 5, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p05_degraded", "page_id": 5, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT515403", "query": "account number", "checker": "exact"}
+{"id": "p05_handwriting", "page_id": 5, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p06_print", "page_id": 6, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1006", "query": "invoice number", "checker": "exact"}
+{"id": "p06_table", "page_id": 6, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "2680.79", "query": "table total amount", "checker": "exact"}
+{"id": "p06_figure", "page_id": 6, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p06_degraded", "page_id": 6, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT115729", "query": "account number", "checker": "exact"}
+{"id": "p06_handwriting", "page_id": 6, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p07_print", "page_id": 7, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1007", "query": "invoice number", "checker": "exact"}
+{"id": "p07_table", "page_id": 7, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "1134.07", "query": "table total amount", "checker": "exact"}
+{"id": "p07_figure", "page_id": 7, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p07_degraded", "page_id": 7, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT137384", "query": "account number", "checker": "exact"}
+{"id": "p07_handwriting", "page_id": 7, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p08_print", "page_id": 8, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1008", "query": "invoice number", "checker": "exact"}
+{"id": "p08_table", "page_id": 8, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "4063.76", "query": "table total amount", "checker": "exact"}
+{"id": "p08_figure", "page_id": 8, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p08_degraded", "page_id": 8, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT131543", "query": "account number", "checker": "exact"}
+{"id": "p08_handwriting", "page_id": 8, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p09_print", "page_id": 9, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1009", "query": "invoice number", "checker": "exact"}
+{"id": "p09_table", "page_id": 9, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "5445.56", "query": "table total amount", "checker": "exact"}
+{"id": "p09_figure", "page_id": 9, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p09_degraded", "page_id": 9, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT719665", "query": "account number", "checker": "exact"}
+{"id": "p09_handwriting", "page_id": 9, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p10_print", "page_id": 10, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1010", "query": "invoice number", "checker": "exact"}
+{"id": "p10_table", "page_id": 10, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "8605.29", "query": "table total amount", "checker": "exact"}
+{"id": "p10_figure", "page_id": 10, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p10_degraded", "page_id": 10, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT771394", "query": "account number", "checker": "exact"}
+{"id": "p10_handwriting", "page_id": 10, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p11_print", "page_id": 11, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1011", "query": "invoice number", "checker": "exact"}
+{"id": "p11_table", "page_id": 11, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "175.84", "query": "table total amount", "checker": "exact"}
+{"id": "p11_figure", "page_id": 11, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p11_degraded", "page_id": 11, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT189117", "query": "account number", "checker": "exact"}
+{"id": "p11_handwriting", "page_id": 11, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p12_print", "page_id": 12, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1012", "query": "invoice number", "checker": "exact"}
+{"id": "p12_table", "page_id": 12, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "4657.52", "query": "table total amount", "checker": "exact"}
+{"id": "p12_figure", "page_id": 12, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p12_degraded", "page_id": 12, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT678046", "query": "account number", "checker": "exact"}
+{"id": "p12_handwriting", "page_id": 12, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p13_print", "page_id": 13, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1013", "query": "invoice number", "checker": "exact"}
+{"id": "p13_table", "page_id": 13, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "1463.90", "query": "table total amount", "checker": "exact"}
+{"id": "p13_figure", "page_id": 13, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p13_degraded", "page_id": 13, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT366332", "query": "account number", "checker": "exact"}
+{"id": "p13_handwriting", "page_id": 13, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p14_print", "page_id": 14, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1014", "query": "invoice number", "checker": "exact"}
+{"id": "p14_table", "page_id": 14, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "3862.65", "query": "table total amount", "checker": "exact"}
+{"id": "p14_figure", "page_id": 14, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p14_degraded", "page_id": 14, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT403080", "query": "account number", "checker": "exact"}
+{"id": "p14_handwriting", "page_id": 14, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p15_print", "page_id": 15, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1015", "query": "invoice number", "checker": "exact"}
+{"id": "p15_table", "page_id": 15, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "9326.98", "query": "table total amount", "checker": "exact"}
+{"id": "p15_figure", "page_id": 15, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p15_degraded", "page_id": 15, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT213169", "query": "account number", "checker": "exact"}
+{"id": "p15_handwriting", "page_id": 15, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p16_print", "page_id": 16, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1016", "query": "invoice number", "checker": "exact"}
+{"id": "p16_table", "page_id": 16, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "4866.49", "query": "table total amount", "checker": "exact"}
+{"id": "p16_figure", "page_id": 16, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p16_degraded", "page_id": 16, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT170072", "query": "account number", "checker": "exact"}
+{"id": "p16_handwriting", "page_id": 16, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p17_print", "page_id": 17, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1017", "query": "invoice number", "checker": "exact"}
+{"id": "p17_table", "page_id": 17, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "108.27", "query": "table total amount", "checker": "exact"}
+{"id": "p17_figure", "page_id": 17, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p17_degraded", "page_id": 17, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT319904", "query": "account number", "checker": "exact"}
+{"id": "p17_handwriting", "page_id": 17, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p18_print", "page_id": 18, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1018", "query": "invoice number", "checker": "exact"}
+{"id": "p18_table", "page_id": 18, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "957.60", "query": "table total amount", "checker": "exact"}
+{"id": "p18_figure", "page_id": 18, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p18_degraded", "page_id": 18, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT493701", "query": "account number", "checker": "exact"}
+{"id": "p18_handwriting", "page_id": 18, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p19_print", "page_id": 19, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1019", "query": "invoice number", "checker": "exact"}
+{"id": "p19_table", "page_id": 19, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "6611.53", "query": "table total amount", "checker": "exact"}
+{"id": "p19_figure", "page_id": 19, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p19_degraded", "page_id": 19, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT176586", "query": "account number", "checker": "exact"}
+{"id": "p19_handwriting", "page_id": 19, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p20_print", "page_id": 20, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1020", "query": "invoice number", "checker": "exact"}
+{"id": "p20_table", "page_id": 20, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "3352.99", "query": "table total amount", "checker": "exact"}
+{"id": "p20_figure", "page_id": 20, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p20_degraded", "page_id": 20, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT807693", "query": "account number", "checker": "exact"}
+{"id": "p20_handwriting", "page_id": 20, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p21_print", "page_id": 21, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1021", "query": "invoice number", "checker": "exact"}
+{"id": "p21_table", "page_id": 21, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "1527.39", "query": "table total amount", "checker": "exact"}
+{"id": "p21_figure", "page_id": 21, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p21_degraded", "page_id": 21, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT448741", "query": "account number", "checker": "exact"}
+{"id": "p21_handwriting", "page_id": 21, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p22_print", "page_id": 22, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1022", "query": "invoice number", "checker": "exact"}
+{"id": "p22_table", "page_id": 22, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "6818.97", "query": "table total amount", "checker": "exact"}
+{"id": "p22_figure", "page_id": 22, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p22_degraded", "page_id": 22, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT223723", "query": "account number", "checker": "exact"}
+{"id": "p22_handwriting", "page_id": 22, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}
+{"id": "p23_print", "page_id": 23, "cls": "print", "bbox": [40, 40, 520, 74], "true_value": "INV-1023", "query": "invoice number", "checker": "exact"}
+{"id": "p23_table", "page_id": 23, "cls": "table", "bbox": [280, 155, 520, 200], "true_value": "1755.01", "query": "table total amount", "checker": "exact"}
+{"id": "p23_figure", "page_id": 23, "cls": "figure", "bbox": [40, 230, 300, 380], "true_value": "Q3", "query": "which quarter is the peak bar", "checker": "exact"}
+{"id": "p23_degraded", "page_id": 23, "cls": "degraded", "bbox": [40, 410, 520, 444], "true_value": "ACCT162802", "query": "account number", "checker": "exact"}
+{"id": "p23_handwriting", "page_id": 23, "cls": "handwriting", "bbox": [560, 120, 800, 160], "true_value": "APPROVED", "query": "approval stamp text", "checker": "exact"}

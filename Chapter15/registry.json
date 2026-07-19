@@ -1,0 +1,18 @@
+{
+  "last_verified": "2026-07-19",
+  "segmenter_model_id": "microsoft/layoutlmv3-base",
+  "segmenter_revision": "main",
+  "text_lane_engine": "tesseract",
+  "text_lane_pkg": "pytesseract==0.3.13",
+  "text_lane_system": "tesseract-ocr 5.3.4",
+  "vision_model_id": "Qwen/Qwen2-VL-2B-Instruct",
+  "vision_revision": "main",
+  "vision_quantization": "4bit-nf4",
+  "speech_model_id": "openai/whisper-small",
+  "speech_revision": "main",
+  "escalation_floor": 0.55,
+  "grounded_bar": 0.90,
+  "usd_per_page_text": 0.0004,
+  "usd_per_1k_vision_tokens": 0.0025,
+  "usd_per_escalation_human": 0.85
+}

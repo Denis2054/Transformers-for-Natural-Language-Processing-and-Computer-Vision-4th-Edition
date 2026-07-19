@@ -1,0 +1,15 @@
+{
+  "registry_path": "registry.json",
+  "corpus_spec_path": "messy_docs_v1.jsonl",
+  "corpus_pages_path": "messy_docs_v1_pages.npz",
+  "runs_dir": "/content/drive/MyDrive/docpipe_runs",
+  "n_pages": 24,
+  "segment_classes": ["print", "table", "figure", "degraded", "handwriting"],
+  "seed": 11,
+  "use_real_lanes": false,
+  "cost": {"text": 1.0, "vision": 40.0, "ESCALATE": 0.0},
+  "sim_reliability": {
+    "text":   {"print": 0.985, "table": 0.94, "figure": 0.20, "degraded": 0.42, "handwriting": 0.15},
+    "vision": {"print": 0.96,  "table": 0.90, "figure": 0.93, "degraded": 0.86, "handwriting": 0.58}
+  }
+}

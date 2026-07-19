@@ -1,0 +1,40 @@
+{
+  "corpus": "messy_docs_v1",
+  "seed": 11,
+  "n_pages": 24,
+  "segment_classes": [
+    "print",
+    "table",
+    "figure",
+    "degraded",
+    "handwriting"
+  ],
+  "n_segments": 120,
+  "page_checksums": {
+    "0": "0800dc8a4ef6",
+    "1": "73708245ed13",
+    "2": "0567eccafdc3",
+    "3": "b177169438e8",
+    "4": "65ddb995f919",
+    "5": "d1892c87bada",
+    "6": "35247018f4c7",
+    "7": "215c049fd2e1",
+    "8": "5aff705f91b4",
+    "9": "159bf0192df7",
+    "10": "cf0e674c354b",
+    "11": "058106444c31",
+    "12": "248b4a36255f",
+    "13": "68ff13b0318f",
+    "14": "1de27c6b12b7",
+    "15": "871e1a810bfe",
+    "16": "b169e297a9f4",
+    "17": "b697e20386b2",
+    "18": "1f5727d4fb15",
+    "19": "2b3e207e2979",
+    "20": "2e61f0bbb61c",
+    "21": "865f76fe5b16",
+    "22": "283b074ef032",
+    "23": "7a2d7e11c1e7"
+  },
+  "jsonl_sha256": "8e42a1475e745f0f1df8bf81a106cbcdd48e3a5a37a1b63a14eeeb4526f1d3a8"
+}
