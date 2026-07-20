@@ -51,9 +51,10 @@ CONSTRAINTS
   pinned; the price table and snapshots come from the registry.
 
 DECISION BINDINGS
-- provider list, routing policy, and price table come from the registry.
+- provider metadata and price table come from the registry.
+- routing policy comes from config.
 - model snapshot pin versus floating alias comes from the registry.
-- latency envelope and token count band come from the registry.
+- latency envelope and token count band come from config.
 
 ACCEPTANCE CRITERIA (the harness enforces these; see Table 5.2)
 - AC1 completeness: every task served through the gateway on both bindings;
