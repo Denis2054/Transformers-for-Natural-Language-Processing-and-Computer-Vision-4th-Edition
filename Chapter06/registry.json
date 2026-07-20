@@ -1,5 +1,5 @@
 {
-  "last_verified": "2026-07-17",
+  "last_verified": "2026-07-20",
   "embedder_reference_id": "reference-hashing-embedder-v1",
   "embedder_reference_revision": "v1",
   "embedder_dim": 256,
@@ -20,7 +20,7 @@
   "groundedness_threshold": 0.35,
   "ac1_recall_min": 0.90,
   "ac2_mrr_min": 0.70,
-  "ac3_groundedness_min": 0.85,
+  "ac3_groundedness_min": 1.0,
   "ac4_abstain_min": 0.90,
   "ac5_mean_query_ms_max": 250.0,
   "managed_index_usd_per_gb_month": null,
