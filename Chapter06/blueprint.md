@@ -65,8 +65,7 @@ CONTRACTS
 CONSTRAINTS
 - Runs end to end on a free Colab CPU; both backends are fully local so NO
   key is required; a managed backend is used only if the registry binds one
-  and a key is present, else a second local backend (a SQL-native SQLite
-  store).
+  and a key is present, else a second local backend (aSQLite-backed storage adapter).
 - The embedder is deterministic in the reference path so the run reproduces;
   a real embedder is one flag (config use_real_embedder), and its registry
   revision and quantization are threaded into the loading call.
