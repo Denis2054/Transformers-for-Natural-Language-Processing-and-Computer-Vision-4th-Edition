@@ -7,6 +7,6 @@
   "breaker_threshold": 3,
   "latency_envelope_ms": 8000,
   "token_band_pct": 0.25,
-  "use_local_model": true,
+  "use_local_model": false,
   "seed": 5
 }
