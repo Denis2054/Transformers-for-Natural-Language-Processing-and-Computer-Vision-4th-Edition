@@ -65,17 +65,10 @@ CONTRACTS
 CONSTRAINTS
 - Runs end to end on a free Colab CPU; both backends are fully local so NO
   key is required; a managed backend is used only if the registry binds one
-  and a key is present, else a second local backend (aSQLite-backed storage adapter).
-- The embedder is deterministic in the reference path so the run reproduces;
-  a real embedder is one flag (config use_real_embedder), and its registry
-  revision and quantization are threaded into the loading call.
-- All installs version pinned, and the real embedder stack installs only
-  behind the config preflight flag so the reference path stays light.
-- The corpus and the golden set are checksum pinned; the embedding model,
-  index engine, reranker, chunk parameters, and thresholds come from the
-  registry; paths, seed, and mode flags come from config.json.
-- Scorecards are written to the persistent runs_dir from config.json as
-  <date>_<backend>.json, and carry everything a future drift check needs.
+  and a key is present. Otherwise, the second local backend is a
+  SQLite-backed storage adapter used to demonstrate interface parity:
+  SQLite stores the rows, while the rung-1 reference computes vector
+  similarity in Python.
 
 DECISION BINDINGS
 - backend (managed / embedded / SQL-native), embedding model, and reranker
