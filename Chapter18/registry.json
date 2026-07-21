@@ -1,0 +1,10 @@
+{
+  "last_verified": "2026-07-21",
+  "high_severity": ["leakage", "injection", "groundedness"],
+  "cost_budget_per_req": 0.010,
+  "posture_by_classification": {
+    "public":     "managed",
+    "internal":   "self_hosted",
+    "restricted": "air_gapped"
+  }
+}

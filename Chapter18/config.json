@@ -1,0 +1,11 @@
+{
+  "manifest_path":       "composition_manifest.yaml",
+  "registry_path":       "registry.json",
+  "spine_registry_path": "spine_registry.json",
+  "golden_set_path":     "capstone_golden_v1.jsonl",
+  "corpus_path":         "capstone_corpus.json",
+  "runs_dir":            "/content/drive/MyDrive/ai_harness_runs",
+  "seed":                7,
+  "run_capstone":        true,
+  "install_toolchain":   false
+}

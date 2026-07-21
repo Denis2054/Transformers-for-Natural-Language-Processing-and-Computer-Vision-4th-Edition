@@ -1,0 +1,8 @@
+{
+  "acme": {
+    "acme": "ACME Q3 policy: refunds within 30 days; data stays in-region."
+  },
+  "beta": {
+    "beta": "BETA refund window is 14 days; tickets are tenant-private."
+  }
+}
