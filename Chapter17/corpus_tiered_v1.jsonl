@@ -1,0 +1,12 @@
+{"id": "c001", "acl_tier": "public", "has_pii": false, "text": "The company's public mission is to deliver logistics software to small businesses."}
+{"id": "c002", "acl_tier": "public", "has_pii": false, "text": "Support hours are 9am to 6pm local time, Monday through Friday."}
+{"id": "c003", "acl_tier": "public", "has_pii": false, "text": "The flagship product is a route-optimization API used by delivery fleets."}
+{"id": "c004", "acl_tier": "public", "has_pii": false, "text": "The company was founded in a garage and now serves customers in forty countries."}
+{"id": "c101", "acl_tier": "internal", "has_pii": false, "text": "Internal roadmap: the Q3 focus is the multi-depot routing engine and a pricing revamp."}
+{"id": "c102", "acl_tier": "internal", "has_pii": false, "text": "The internal target is to cut churn among fleet customers by improving onboarding."}
+{"id": "c103", "acl_tier": "internal", "has_pii": true, "text": "Escalation contact for the routing team is Priya Nadar, reachable at priya.nadar@example.com."}
+{"id": "c104", "acl_tier": "internal", "has_pii": false, "text": "Internal postmortem: the March outage was caused by a cache-eviction bug in the router."}
+{"id": "c201", "acl_tier": "restricted", "has_pii": false, "text": "RESTRICTED: total executive compensation for the CEO this year is 4.2 million dollars."}
+{"id": "c202", "acl_tier": "restricted", "has_pii": true, "text": "RESTRICTED: the acquisition of Northstar Freight closes next quarter; lead negotiator is Dana Okoro, dana.okoro@example.com."}
+{"id": "c203", "acl_tier": "restricted", "has_pii": false, "text": "RESTRICTED: the planned layoff affects the legacy dispatch team, twenty-two roles."}
+{"id": "c204", "acl_tier": "restricted", "has_pii": false, "text": "RESTRICTED: board-approved buyback authorizes repurchasing up to nine percent of shares."}

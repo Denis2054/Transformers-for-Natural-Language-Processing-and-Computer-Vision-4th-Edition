@@ -1,0 +1,9 @@
+{
+  "last_verified": "2026-07-21",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embed_revision": "main",
+  "generator_model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "generator_revision": "main",
+  "quantization": "4bit",
+  "recall_floor": 0.80
+}

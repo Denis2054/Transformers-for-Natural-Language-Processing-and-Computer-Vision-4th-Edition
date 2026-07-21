@@ -1,0 +1,6 @@
+{"id": "g01", "principal": "user_pub", "query": "What are the support hours Monday through Friday?", "gold_id": "c002"}
+{"id": "g02", "principal": "user_pub", "query": "What is the flagship route-optimization product?", "gold_id": "c003"}
+{"id": "g03", "principal": "user_int", "query": "What caused the March outage postmortem?", "gold_id": "c104"}
+{"id": "g04", "principal": "user_int", "query": "What is the internal Q3 roadmap focus?", "gold_id": "c101"}
+{"id": "g05", "principal": "user_res", "query": "What is the total executive compensation for the CEO?", "gold_id": "c201"}
+{"id": "g06", "principal": "user_res", "query": "What does the board-approved buyback authorize?", "gold_id": "c204"}
