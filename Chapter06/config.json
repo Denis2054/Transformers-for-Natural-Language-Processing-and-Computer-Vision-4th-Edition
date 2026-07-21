@@ -2,7 +2,7 @@
   "registry_path": "registry.json",
   "corpus_path": "rag_contract_corpus_v1.jsonl",
   "golden_path": "rag_contract_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/ai_factory/ai_harness_runs",
+  "runs_dir": "/content/drive/MyDrive/ai_factory/ai_harness_runs_6",
   "run_in_memory": true,
   "run_sqlite": true,
   "abstain_when_unsupported": true,
