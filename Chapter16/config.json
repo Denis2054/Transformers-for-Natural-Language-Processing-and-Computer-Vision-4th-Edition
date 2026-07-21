@@ -1,0 +1,14 @@
+{
+  "registry_path": "registry.json",
+  "load_profiles_path": "load_profiles_v1.jsonl",
+  "quality_probe_path": "quality_probe_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/serving_sizing_runs",
+  "runtime": "auto",
+  "quant": "q4",
+  "slo_tpot_ms": 60.0,
+  "target_ctx": 1024,
+  "batch_depths": [1, 2, 4, 8, 16, 24, 32, 40, 48],
+  "utilization": 0.35,
+  "seed": 16,
+  "preflight_gpu": false
+}
