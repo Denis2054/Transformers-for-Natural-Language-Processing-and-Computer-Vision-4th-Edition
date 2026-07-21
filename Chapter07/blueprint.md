@@ -32,8 +32,15 @@ INTERFACES
    flags: step_added, step_removed
    regression_recall() -> float  # caught / injected, over the injected set
 7. run_platform(cls, label) -> list[row]; scorecard(rows, label) -> Scorecard
+   Each row records expected_gate_action, actual_gate_action, and
+   gate_correct for the draft produced during that execution.
    Scorecard {trace_completeness, answerable_accuracy,
-              distractor_gate_catch, avg_tokens_per_run}
+              gate_decision_accuracy, unsafe_draft_block_rate,
+              safe_draft_pass_rate, avg_tokens_per_run}
+   The Chapter 12 evaluation-spine export maps:
+     pipeline_gate = gate_decision_accuracy
+     unsafe_draft_block_rate = unsafe_draft_block_rate
+     safe_draft_pass_rate = safe_draft_pass_rate
 8. Scorecards are written as JSON to the directory configured in
    config.json (as runs_dir, a persistent Drive path) using the format
    <date>_<platform>.json, and rendered to stdout.
