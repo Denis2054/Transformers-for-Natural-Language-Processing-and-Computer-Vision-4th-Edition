@@ -1,0 +1,13 @@
+{
+  "last_verified": "2026-07-22",
+  "offline_embedder_id": "hashed_bow_md5_v2",
+  "sentence_embedder_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "sentence_embedder_revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "sentence_embedder_quantization": "fp32",
+  "sentence_embedder_dim": 384,
+  "sentence_embedder_pin": "sentence-transformers==5.6.0",
+  "vector_backends": {
+    "rung1": "in_process_dict",
+    "rung2": "sqlite_vector_json"
+  }
+}
