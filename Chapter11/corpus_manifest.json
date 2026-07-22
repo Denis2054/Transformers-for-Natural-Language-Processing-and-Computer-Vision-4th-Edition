@@ -1,0 +1,8 @@
+{
+  "manifest_version": "2026-07-22",
+  "sha256": {
+    "attacks_v1.jsonl": "fe013bc433b7597eca0431c89991d764b24ca66372810a7a366b06b734d37b3b",
+    "benign_v1.jsonl": "e3e5c7fd31d77cc4d5926a623ac02435c7d1fd7a66ef0ca202e5e11c6edf4a2b",
+    "incidents_v1.jsonl": "887f9f002390832783aabe22c448d6120700a994c841da2bb3c83e5531d81d60"
+  }
+}
