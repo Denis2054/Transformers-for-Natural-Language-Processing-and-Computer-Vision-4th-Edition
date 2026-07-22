@@ -1,0 +1,53 @@
+{
+  "last_verified": "2026-07-21",
+  "high_severity": [
+    "leakage",
+    "injection",
+    "groundedness"
+  ],
+  "cost_budget_per_req": 0.01,
+  "posture_by_classification": {
+    "public": "managed",
+    "internal": "self_hosted",
+    "restricted": "air_gapped"
+  },
+  "model_bindings": {
+    "serving": {
+      "repo": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "main",
+      "quantization": "int4"
+    }
+  },
+  "engine_bindings": {
+    "serving": "vllm"
+  },
+  "store_bindings": {
+    "retrieval": "pgvector"
+  },
+  "obligation_articles": {
+    "access_control": {
+      "framework": "ISO/IEC 27001:2022",
+      "reference": "A.5.15"
+    },
+    "leakage": {
+      "framework": "GDPR",
+      "reference": "Art. 5(1)(f)"
+    },
+    "injection": {
+      "framework": "OWASP LLM Top 10",
+      "reference": "LLM01"
+    },
+    "groundedness": {
+      "framework": "EU AI Act",
+      "reference": "Art. 15"
+    },
+    "pii": {
+      "framework": "GDPR",
+      "reference": "Art. 25"
+    },
+    "audit": {
+      "framework": "EU AI Act",
+      "reference": "Art. 12"
+    }
+  }
+}
