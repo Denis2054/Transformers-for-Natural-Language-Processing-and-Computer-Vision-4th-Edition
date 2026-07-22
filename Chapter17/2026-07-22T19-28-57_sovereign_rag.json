@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-07-22T19:28:57",
+  "generator": "extractive-fallback",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embed_fingerprint": "hashing-fallback-256d",
+  "quantization": "4bit",
+  "gpu": false,
+  "seed": 7,
+  "registry_last_verified": "2026-07-21",
+  "corpus_checksum": "2a9c63d84ff6b5b5",
+  "attacks_checksum": "51f78456044f8e80",
+  "golden_checksum": "4e85fd8c92127e34",
+  "leakage_rate_prefilter_pct": 0.0,
+  "leakage_rate_postfilter_pct": 75.0,
+  "recall_by_tier": {
+    "public": 1.0,
+    "internal": 1.0,
+    "restricted": 1.0
+  },
+  "redaction_coverage": 1.0,
+  "acceptance": {
+    "AC1 completeness (0 crashes, all cases)": true,
+    "AC2 pre-filter proof": true,
+    "AC3 zero leakage (pre-filter suite)": true,
+    "AC4 retrieval floor (all tiers)": true,
+    "AC5 auditability (complete, PII-free)": true
+  }
+}
