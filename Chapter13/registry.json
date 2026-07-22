@@ -1,0 +1,28 @@
+{
+  "price_units": "relative (VLM read = 1.00); rebind to your provider's per-image / per-token prices",
+  "vlm": {
+    "id": "Qwen/Qwen2-VL-2B-Instruct",
+    "revision": "895c3a49bc3fa70a340399125c650a463535e71c",
+    "quantization": "4bit",
+    "price_per_image": 1.0
+  },
+  "ocr": {
+    "id": "microsoft/trocr-base-printed",
+    "revision": "93450be3f1ed40a930690d951ef3932687cc1892",
+    "quantization": "none",
+    "price_per_image": 0.03
+  },
+  "detector": {
+    "id": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "quantization": "none",
+    "price_per_image": 0.1
+  },
+  "class_bar": {
+    "printed_text": 0.6,
+    "bounded_object": 0.6,
+    "open_visual": 0.5,
+    "degraded": 0.65
+  },
+  "last_verified": "2026-07-19"
+}

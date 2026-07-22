@@ -1,0 +1,11 @@
+{
+  "registry_path": "registry.json",
+  "corpus_path": "corpus_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
+  "use_real_models": false,
+  "n_per_class": 24,
+  "cal_split": 0.30,
+  "conf_floor": 0.55,
+  "route_cost": 0.01,
+  "seed": 7
+}
