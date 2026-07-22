@@ -1,0 +1,14 @@
+{
+  "registry_path": "registry.json",
+  "labels_path": "judge_calibration_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
+  "seed": 7,
+  "n_labels": 50,
+  "sweep_n": 400,
+  "sweep_min_balance": 0.5,
+  "sweep_max_balance": 0.95,
+  "sweep_points": 30,
+  "candidate_module_path": "eval_spine.py",
+  "run_frontier_judge": false,
+  "install_judge_backend": false
+}
