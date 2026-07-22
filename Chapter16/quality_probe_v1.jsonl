@@ -1,0 +1,4 @@
+{"id": "qp-general_fluency", "class": "general_fluency", "checker": "retention_floor", "full_precision_reference": 1.0, "retention": 0.985, "note": "open-ended generation; least sensitive to weight precision"}
+{"id": "qp-summarization", "class": "summarization", "checker": "retention_floor", "full_precision_reference": 1.0, "retention": 0.962, "note": "abstractive summaries; mild degradation under q4"}
+{"id": "qp-numeric_extraction", "class": "numeric_extraction", "checker": "retention_floor", "full_precision_reference": 1.0, "retention": 0.874, "note": "exact numeric fields; the fragile class under quantization, shown here at the floor's edge -- illustrative fixture, not a measured verdict (AC4 is SIMULATED; the model is not invoked)"}
+{"id": "qp-structured_json", "class": "structured_json", "checker": "retention_floor", "full_precision_reference": 1.0, "retention": 0.938, "note": "schema-valid JSON; structural checks survive quantization well"}
