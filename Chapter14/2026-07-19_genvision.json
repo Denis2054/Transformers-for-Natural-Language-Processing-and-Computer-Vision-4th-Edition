@@ -1,0 +1,208 @@
+{
+  "run_date": "2026-07-19",
+  "suite_checksum": "4af8036fbf8d82aa",
+  "seed": 7,
+  "steps": 28,
+  "resolution": 768,
+  "guidance_grid": [
+    1.5,
+    3.0,
+    5.0,
+    7.5,
+    12.0,
+    20.0
+  ],
+  "registry_last_verified": "2026-07-19",
+  "generators": {
+    "generator_a": {
+      "id": "stabilityai/stable-diffusion-xl-base-1.0",
+      "kind": "latent_diffusion",
+      "revision": "main",
+      "precision": "fp16",
+      "sampler": "EulerDiscreteScheduler",
+      "license": "CreativeML-OpenRAIL++-M",
+      "train_license": "web-scale-mixed",
+      "guidance_gain": 1.0,
+      "fingerprint": "7c0df1e68492"
+    },
+    "generator_b": {
+      "id": "stabilityai/stable-diffusion-3-medium-diffusers",
+      "kind": "flow_transformer",
+      "revision": "main",
+      "precision": "fp16",
+      "sampler": "FlowMatchEulerDiscreteScheduler",
+      "license": "Stability-NC-Research-Community",
+      "train_license": "filtered-public-plus-synthetic",
+      "guidance_gain": 2.0,
+      "fingerprint": "4405db08f077"
+    }
+  },
+  "samplers": {
+    "generator_a": "EulerDiscreteScheduler",
+    "generator_b": "FlowMatchEulerDiscreteScheduler"
+  },
+  "judge_calibration": {
+    "controlled_edit": 1.0,
+    "prompt_only": 1.0,
+    "style_adaptation": 1.0
+  },
+  "guidance_sweep": {
+    "generator_a": [
+      {
+        "guidance": 1.5,
+        "cls": "prompt_only",
+        "mean_fidelity": 4
+      },
+      {
+        "guidance": 3.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 4
+      },
+      {
+        "guidance": 5.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 5
+      },
+      {
+        "guidance": 7.5,
+        "cls": "prompt_only",
+        "mean_fidelity": 5
+      },
+      {
+        "guidance": 12.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 5
+      },
+      {
+        "guidance": 20.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 4
+      }
+    ],
+    "generator_b": [
+      {
+        "guidance": 1.5,
+        "cls": "prompt_only",
+        "mean_fidelity": 4
+      },
+      {
+        "guidance": 3.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 5
+      },
+      {
+        "guidance": 5.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 5
+      },
+      {
+        "guidance": 7.5,
+        "cls": "prompt_only",
+        "mean_fidelity": 5
+      },
+      {
+        "guidance": 12.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 4
+      },
+      {
+        "guidance": 20.0,
+        "cls": "prompt_only",
+        "mean_fidelity": 4
+      }
+    ]
+  },
+  "guidance_plateau": {
+    "generator_a": {
+      "saturation_guidance": 5.0,
+      "reversal_guidance": 20.0
+    },
+    "generator_b": {
+      "saturation_guidance": 3.0,
+      "reversal_guidance": 12.0
+    }
+  },
+  "lora": {
+    "adapter": {
+      "adapter": "lora_flatvector",
+      "rank": 8,
+      "steps": 400,
+      "train_license": "CC0"
+    },
+    "rows": [
+      {
+        "id": "s01",
+        "style_fidelity_base": 3,
+        "style_fidelity_lora": 5,
+        "prompt_align_base": 0.663,
+        "prompt_align_lora": 0.613,
+        "lora_provenance": {
+          "adapter": "lora_flatvector",
+          "train_license": "CC0"
+        }
+      }
+    ]
+  },
+  "by_class": {
+    "controlled_edit": {
+      "generator_a": {
+        "mean_prompt_fidelity": 5,
+        "mean_control_adherence": 4,
+        "mean_control_agreement": 0.9,
+        "mean_align": 0.68,
+        "acceptance_rate": 1.0,
+        "cost_per_accepted_image_usd": 4.9e-05,
+        "mean_latency_s": 0.5
+      },
+      "generator_b": {
+        "mean_prompt_fidelity": 4,
+        "mean_control_adherence": 3,
+        "mean_control_agreement": 0.9,
+        "mean_align": 0.586,
+        "acceptance_rate": 0.0,
+        "cost_per_accepted_image_usd": 48611.111111,
+        "mean_latency_s": 0.5
+      }
+    },
+    "prompt_only": {
+      "generator_a": {
+        "mean_prompt_fidelity": 5,
+        "mean_control_adherence": 5,
+        "mean_control_agreement": null,
+        "mean_align": 0.782,
+        "acceptance_rate": 1.0,
+        "cost_per_accepted_image_usd": 4.9e-05,
+        "mean_latency_s": 0.5
+      },
+      "generator_b": {
+        "mean_prompt_fidelity": 5,
+        "mean_control_adherence": 5,
+        "mean_control_agreement": null,
+        "mean_align": 0.674,
+        "acceptance_rate": 1.0,
+        "cost_per_accepted_image_usd": 4.9e-05,
+        "mean_latency_s": 0.5
+      }
+    },
+    "style_adaptation": {
+      "generator_a": {
+        "mean_prompt_fidelity": 5,
+        "mean_control_adherence": 5,
+        "mean_control_agreement": null,
+        "mean_align": 0.613,
+        "acceptance_rate": 1.0,
+        "cost_per_accepted_image_usd": 4.9e-05,
+        "mean_latency_s": 0.5
+      },
+      "generator_b": {
+        "mean_prompt_fidelity": 4,
+        "mean_control_adherence": 4,
+        "mean_control_agreement": null,
+        "mean_align": 0.521,
+        "acceptance_rate": 1.0,
+        "cost_per_accepted_image_usd": 4.9e-05,
+        "mean_latency_s": 0.5
+      }
+    }
+  }
+}
