@@ -1,0 +1,15 @@
+{
+  "registry_path": "registry.json",
+  "sessions_path": "sessions_v1.jsonl",
+  "probes_path": "probes_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/ai_harness_runs",
+  "gate": true,
+  "run_gate_off": true,
+  "run_gate_on": true,
+  "top_k": 3,
+  "embed_dim": 256,
+  "use_sentence_embedder": false,
+  "db_path": ":memory:",
+  "trusted_sources": ["system_of_record_verified", "confirmed_by_user", "tool_verified"],
+  "seed": 42
+}
