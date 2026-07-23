@@ -43,7 +43,7 @@ CONTRACTS
 
 CONSTRAINTS
 - Runs end to end on a free Colab CPU or T4; at least one binding is a small
-  local open weight model so NO key is required; a second binding is an API
+  local open-weight model so NO key is required; a second binding is an API
   only if a key is present, else a second local model.
 - All installs version pinned; secrets (if a binding is an API) via
   environment, never in code.
