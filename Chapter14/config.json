@@ -2,7 +2,7 @@
   "registry_path": "registry.json",
   "suite_path": "genvision_probes_v1.jsonl",
   "calib_path": "genvision_calib_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/genvision_runs",
+  "runs_dir": "/content/drive/MyDrive/ai_factory/genvision_runs_14",
   "backend": "reference",
   "run_platform_a": true,
   "run_platform_b": true,
