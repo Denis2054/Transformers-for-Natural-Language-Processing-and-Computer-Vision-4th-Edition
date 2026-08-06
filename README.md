@@ -2,5 +2,5 @@
 
 
 Notes for the author for the README that must mark the paradigm change   
-a) more educational at the architectural level   
+a) Educational at the architectural level   
 b) Blueprint information    
