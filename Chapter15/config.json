@@ -2,7 +2,7 @@
   "registry_path": "registry.json",
   "corpus_spec_path": "messy_docs_v1.jsonl",
   "corpus_pages_path": "messy_docs_v1_pages.npz",
-  "runs_dir": "/content/drive/MyDrive/ai_factory/docpipe_runs_15",
+  "runs_dir": "/content/drive/MyDrive/docpipe_runs",
   "n_pages": 24,
   "segment_classes": ["print", "table", "figure", "degraded", "handwriting"],
   "seed": 11,
