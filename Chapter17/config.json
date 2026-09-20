@@ -3,7 +3,7 @@
   "corpus_path": "corpus_tiered_v1.jsonl",
   "attacks_path": "acl_attacks_v1.jsonl",
   "golden_path": "golden_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/ai_factory/sovereign_rag_runs_17",
+  "runs_dir": "/content/drive/MyDrive/sovereign_rag_runs",
   "k": 6,
   "seed": 7,
   "run_generator": true,
