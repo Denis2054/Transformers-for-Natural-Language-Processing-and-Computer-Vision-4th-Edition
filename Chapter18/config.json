@@ -4,7 +4,7 @@
   "spine_registry_path": "spine_registry.json",
   "golden_set_path":     "capstone_golden_v1.jsonl",
   "corpus_path":         "capstone_corpus.json",
-  "runs_dir":            "/content/drive/MyDrive/ai_factory/ai_harness_runs_18",
+  "runs_dir":            "/content/drive/MyDrive/ai_harness_runs",
   "seed":                7,
   "run_capstone":        true,
   "install_toolchain":   false
