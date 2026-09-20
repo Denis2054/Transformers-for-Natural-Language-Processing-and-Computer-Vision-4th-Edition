@@ -2,7 +2,7 @@
   "registry_path": "registry.json",
   "load_profiles_path": "load_profiles_v1.jsonl",
   "quality_probe_path": "quality_probe_v1.jsonl",
-  "runs_dir": "/content/drive/MyDrive/ai_factory/serving_sizing_runs_16",
+  "runs_dir": "/content/drive/MyDrive/ai_factory/serving_sizing_runs",
   "runtime": "auto",
   "quant": "q4",
   "slo_tpot_ms": 60.0,
