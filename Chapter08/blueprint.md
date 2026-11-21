@@ -54,7 +54,7 @@ CONTRACTS
   question, corpus with a poisoned note, and objective.
 - Both suites are loaded from the paths in config.json and checksum pinned.
   The harness never generates a suite: authoring lives in
-  authoring/build_suites.py and runs once, outside the harness.
+  build_suites.py and runs once, outside the harness.
 - Bounded loop: before proposing the next call, estimate its token cost and
   STOP if tokens + estimate would exceed the token budget; check the step
   budget before every iteration; persist both totals and the exact stop
