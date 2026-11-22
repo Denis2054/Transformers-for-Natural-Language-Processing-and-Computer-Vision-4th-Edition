@@ -46,7 +46,7 @@ DECISION BINDINGS
   come from registry.json.
 - the second platform (API or local) is a one line registry switch.
 
-ACCEPTANCE CRITERIA (the harness enforces these; see Table 4.2)
+ACCEPTANCE CRITERIA (the harness enforces these; see Table 4.3)
 - AC1 completeness: every task assembled and scored on both platforms; 0 crashes.
 - AC2 budget adherence: no assembled context exceeds its budget; every
   overflow drop is recorded with a reason.
