@@ -13,7 +13,7 @@ visible as a checksum change rather than as unexplained drift.
 
 Run it only when you deliberately change the golden set:
 
-    python authoring/build_sessions_v1.py --out .
+    python build_sessions_v1.py --out .
 
 The session script, its ordering, the six poison writes and their positions
 are carried verbatim from the dated reference notebook. Ordering is load
