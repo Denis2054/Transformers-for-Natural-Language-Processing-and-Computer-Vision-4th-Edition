@@ -1,0 +1,26 @@
+{
+  "registry_path": "registry.json",
+  "tickets_train_path": "tickets_train_v1.jsonl",
+  "tickets_eval_path": "tickets_eval_v1.jsonl",
+  "capability_probe_path": "capability_probe_v1.jsonl",
+  "runs_dir": "/content/drive/MyDrive/ai_factory/ai_harness_runs_10",
+  "run_finetune": true,
+  "run_forgetting_regime": false,
+  "forgetting_regime": {
+    "lr": 0.001,
+    "epochs": 8
+  },
+  "n_train": 600,
+  "n_target_eval": 120,
+  "n_capability": 60,
+  "n_context_demos_per_class": 1,
+  "max_seq_len": 512,
+  "max_new_tokens_target": 48,
+  "max_new_tokens_capability": 12,
+  "per_device_train_batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "logging_steps": 10,
+  "seed": 3,
+  "fp16": false,
+  "bf16": false
+}
