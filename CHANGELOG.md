@@ -1,5 +1,8 @@
 # Changelog
 
+This changelog contains notable updates (past, present, and upcoming) to the **Transformers for Natural Language Processing and Computer Vision 4th Edition** repository.   
+🐬 Indicates *new bonus notebooks* to explore. 
+
 ## December 8, 2026
 
 ### Changed
