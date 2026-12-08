@@ -12,4 +12,4 @@ This changelog contains notable updates (past, present, and upcoming) to the **T
   - Chapters 7, 11 and 14 do not install `sentencepiece`.
 
 ### Added
-- **Note on pip's `diffusers` message.** When an install cell pins `huggingface_hub`, pip may print a red `ERROR` saying that `diffusers` requires a newer `huggingface-hub`. This is a warning, not a failure: Colab preinstalls `diffusers`, these notebooks do not use it, and the pinned packages install correctly. A short note next to the install cell now says so, in every notebook that installs packages.
+- **Note on pip's `diffusers` message.** When an install cell pins `huggingface_hub`, pip may print a red `ERROR` saying that `diffusers` requires a newer `huggingface-hub`. This is a warning, not a failure: Colab preinstalls `diffusers`, these notebooks do not use it, and the pinned packages install correctly. A short note next to the install cell now explains this.
