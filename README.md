@@ -1,6 +1,10 @@
 <h1 align="center">
 Transformers for Natural Language Processing and Computer Vision, Fourth Edition</h1>
-<p align="center">This is the code repository for <a href="https://www.packtpub.com/en-us/product/transformers-for-natural-language-processing-and-computer-vision-9781808655548">Transformers for Natural Language Processing and Computer Vision, Fourth Edition</a>, published by Packt.
+<p align="center">
+  This is the code repository for
+  <a href="https://www.packtpub.com/en-us/product/transformers-for-natural-language-processing-and-computer-vision-9781808655548"><em>Transformers for Natural Language Processing and Computer Vision, Fourth Edition</em></a>,
+  published by Packt.<br>
+  Also available on <a href="https://www.amazon.com/dp/B0HJC4VC8F">Amazon</a>.
 </p>
 
 <h2 align="center">
