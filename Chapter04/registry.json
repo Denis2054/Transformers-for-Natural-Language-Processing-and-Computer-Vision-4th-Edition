@@ -4,7 +4,7 @@
   "verifier_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
   "verifier_revision": "main",
   "verifier_quantization": "4bit",
-  "second_platform_id": "gpt-4o-mini-2024-07-18",
+  "second_platform_id": "gpt-6-luna",
   "second_platform_base_url": null,
   "tokenizer_id": "bert-base-uncased",
   "window_tokens": 8192,
