@@ -22,7 +22,7 @@ Denis Rothman</p>
   &#8287;&#8287;&#8287;&#8287;&#8287;
 </p>
 
-<p align="center">Copyright 2026-2027, Denis Rothman. <strong>Last updated: December 8, 2026</strong></p>
+<p align="center">Copyright 2026-2027, Denis Rothman. <strong>Last updated: December 18, 2026</strong></p>
 <p align="center">See the <a href="./CHANGELOG.md">Changelog</a> for updates, fixes, and upgrades (past, present, coming).</p>
 <p align="center"><strong>Status: Stable.</strong> All 18 chapter notebooks run on Google Colab (December 18, 2026).</p>
 
